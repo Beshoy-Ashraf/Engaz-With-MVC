@@ -1,0 +1,14 @@
+<table class="table table-boardered">
+      @foreach (var item in Model)
+      {
+
+            <tr>
+                  <td>item.Name</td>
+                  <td>item.Price</td>
+                  <td>item.Description</td>
+                  <td><img src="@item.ImageUrl" style="width:100px" /></td>
+            </tr>
+
+      }
+
+</table>
