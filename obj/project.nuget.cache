@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "YL9Vxw+a+mI=",
+  "dgSpecHash": "c1dDBqjHCEs=",
   "success": true,
   "projectFilePath": "/home/besho/MVCFolder/ITIProject/ITIProject.csproj",
   "expectedPackageFiles": [
@@ -32,6 +32,8 @@
     "/home/besho/.nuget/packages/microsoft.extensions.primitives/9.0.0/microsoft.extensions.primitives.9.0.0.nupkg.sha512",
     "/home/besho/.nuget/packages/microsoft.openapi/3.5.3/microsoft.openapi.3.5.3.nupkg.sha512",
     "/home/besho/.nuget/packages/mono.texttemplating/3.0.0/mono.texttemplating.3.0.0.nupkg.sha512",
+    "/home/besho/.nuget/packages/npgsql/9.0.0/npgsql.9.0.0.nupkg.sha512",
+    "/home/besho/.nuget/packages/npgsql.entityframeworkcore.postgresql/9.0.0/npgsql.entityframeworkcore.postgresql.9.0.0.nupkg.sha512",
     "/home/besho/.nuget/packages/system.codedom/6.0.0/system.codedom.6.0.0.nupkg.sha512",
     "/home/besho/.nuget/packages/system.collections.immutable/7.0.0/system.collections.immutable.7.0.0.nupkg.sha512",
     "/home/besho/.nuget/packages/system.composition/7.0.0/system.composition.7.0.0.nupkg.sha512",

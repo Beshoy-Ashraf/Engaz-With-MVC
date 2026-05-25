@@ -13,7 +13,7 @@ public class AppDBContext(DbContextOptions<AppDBContext> options) : DbContext(op
       public DbSet<Store> Stores { get; set; }
       public DbSet<Staff> Staffs { get; set; }
       public DbSet<Item> Items { get; set; }
-      public DbSet<StoreStockLevel> StoreStockLevels { get; set; }
+      public DbSet<StoreStock> StoreStocks { get; set; }
       public DbSet<Customer> Customers { get; set; }
       public DbSet<Order> Orders { get; set; }
       public DbSet<OrderItem> OrderItems { get; set; }
@@ -23,8 +23,4 @@ public class AppDBContext(DbContextOptions<AppDBContext> options) : DbContext(op
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDBContext).Assembly);
       }
 
-}
-
-public class StoreStockLevel
-{
 }

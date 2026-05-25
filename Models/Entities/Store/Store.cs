@@ -10,7 +10,7 @@ public class Store
       public string City { get; set; } = "";
       public required string Code { get; set; }
       public required string Password { get; set; }
-      public List<StoreStock> StoreStockLevel { get; set; } = [];
+      public List<StoreStock> StoreStock { get; set; } = [];
       public List<OrderItem> OrderItems { get; set; } = [];
 
       public DateTime CreatedDate { get; set; } = DateTime.UtcNow;

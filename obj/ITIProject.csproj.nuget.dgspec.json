@@ -63,6 +63,10 @@
             "Microsoft.OpenApi": {
               "target": "Package",
               "version": "[3.5.3, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             }
           },
           "imports": [

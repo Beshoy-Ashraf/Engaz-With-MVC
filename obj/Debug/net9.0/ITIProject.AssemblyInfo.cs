@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ITIProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d7ffb4ccf73358702b1fb09e57fb64a7307b64eb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d68fc61f540af57787e973a61033fee1796732b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ITIProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ITIProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
